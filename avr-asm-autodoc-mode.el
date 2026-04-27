@@ -225,10 +225,10 @@ annoy the user)."
   (unless (avr-asm-typeout-active-p)
     (avr-asm-make-typeout-frame)))
 
-
-;;;;From slime.el line 1118
+;;;;From slime.el Version: 2.30 <ef2af895a9e79306f0789e72b101aa39e960c900>
+;;;;line 780
 (defun avr-asm-oneliner (string)
   "Return STRING truncated to fit in a single echo-area line."
   (substring string 0 (min (length string)
-                           (or (position ?\n string) most-positive-fixnum)
-                           (1- (frame-width)))))
+                           (or (cl-position ?\n string) most-positive-fixnum)
+                           (1- (window-width (minibuffer-window))))))
