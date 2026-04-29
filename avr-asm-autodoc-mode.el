@@ -18,7 +18,7 @@
 ;;     Software Foundation, Inc., 59 Temple Place - Suite 330, Boston,
 ;;     MA 02111-1307, USA.
 
-;;;;Modified from slime.el starting from line 5448
+
 
 (defvar avr-asm-autodoc-mode nil
   "*When non-nil, print documentation about symbols as the point moves.")
